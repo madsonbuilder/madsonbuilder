@@ -34,8 +34,4 @@ I'm a Senior Developer with 8+ years of commercial experience (since 2016), focu
 - Portuguese (native)
 - English (fluent)
 
-## Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-madson--de--carvalho-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madson-de-carvalho-3a5083117/)
-[![GitHub](https://img.shields.io/badge/GitHub-madsonbuilder-181717?style=flat&logo=github&logoColor=white)](https://github.com/madsonbuilder)
-[![Email](https://img.shields.io/badge/Email-madson.de.carvalho%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:madson.de.carvalho@gmail.com)
